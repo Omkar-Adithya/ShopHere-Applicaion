@@ -1,0 +1,6 @@
+{
+  "name": "ShopHere",
+  "description": "ShopHere — Curated modern e-commerce storefront with full-stack cart, wishlist, Razorpay test checkout, order tracking, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
